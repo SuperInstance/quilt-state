@@ -437,3 +437,27 @@ StateManager(state_dir: str)
 ## License
 
 MIT. The notepad is the rider's. The rider is the cowboy's. The cowboy's is the wind's.
+
+
+---
+
+## Roaming the Quilt collection
+
+You came through the **witness log**. That's one of twenty-four doors
+into the same idea — the 5-opcode polyformalism. The other doors are
+metaphored for different audiences (mathematicians, hardware hackers,
+web developers, hardware folks, story readers), but the substrate is
+the same.
+
+**The full map of the collection:** [COLLECTION.md](https://github.com/SuperInstance/AI-Writings/blob/master/seed-canon/COLLECTION.md)
+
+**From here, three wander-paths you might enjoy:**
+
+1. **[quilt-bus](https://github.com/SuperInstance/quilt-bus)** — the pub/sub bus that publishes state changes
+2. **[quilt-saddle-bridge](https://github.com/SuperInstance/quilt-saddle-bridge)** — the durable log that this writes to
+3. **[quilt-substrate-meta](https://github.com/SuperInstance/quilt-substrate-meta)** — the meta substrate that this state can live in
+
+The cowboy's maxim: *The unit of foundation is the cell, not the
+opcode. The 5 opcodes are the 5 messages a cell can receive. The 24
+repos are the 24 doors into the same message. The cowboy is the one
+who wanders.*
